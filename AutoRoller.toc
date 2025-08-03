@@ -1,0 +1,8 @@
+## Interface: 110100
+## Title: AutoRoller
+## Notes: Automatically rolls on loot with Need > Transmog > Greed priority
+## Author: You
+## Version: 2.0
+## SavedVariables: AutoRollerEnabled
+
+AutoRoller.lua
