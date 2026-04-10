@@ -1,5 +1,5 @@
 -- AutoRoller.lua - Native AddOns Panel Integration (Retail 11.1+ Compatible)
-
+-- This addon automatically rolls on loot based on your preferences and integrates with the native AddOns panel for easy configuration.
 local ADDON_NAME = ...
 local f = CreateFrame("Frame")
 f:RegisterEvent("ADDON_LOADED")
